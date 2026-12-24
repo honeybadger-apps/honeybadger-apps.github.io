@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HoneyBadger — офлайн-приложения для Android</title>
+  <meta name="description" content="Офлайн-приложения линейки HoneyBadger для Android: без облака, без водяных знаков и без подписок. HB Сканер — документы, таблицы в Excel и QR без интернета.">
+  <link rel="icon" type="image/png" href="hb-logo.png">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg-start: #F3FAFA;
+      --bg-mid: #CCFBF1;
+      --bg-end: #D9EDFC;
+      --page: #F5FAFB;
+      --surface: #FFFFFF;
+      --container: #E2F7F4;
+      --container-2: #E4F1FD;
+      --accent: #246473;
+      --accent-hover: #1B4E5A;
+      --text: #172F38;
+      --muted: #4B616B;
+      --border: #D6E5E8;
+      --shadow: 0 8px 28px rgba(23, 47, 56, 0.08);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg-start: #0F1F24;
+        --bg-mid: #143239;
+        --bg-end: #122736;
+        --page: #0D171B;
+        --surface: #15242A;
+        --container: #1C3A40;
+        --container-2: #1B3042;
+        --accent: #5CC9C0;
+        --accent-hover: #7ED8D0;
+        --text: #EAF6F7;
+        --muted: #96B2BA;
+        --border: #223A42;
+        --shadow: 0 10px 32px rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--text);
+      background: var(--page);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, var(--bg-start) 0%, var(--bg-mid) 52%, var(--bg-end) 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 48px 20px 44px;
+    }
+
+    .wrap {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .brand img {
+      width: 80px;
+      height: 80px;
+      border-radius: 20px;
+      box-shadow: var(--shadow);
+      background: var(--surface);
+      padding: 6px;
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-size: clamp(28px, 5vw, 38px);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+    }
+
+    .brand p {
+      margin: 8px 0 0;
+      font-size: 17px;
+      color: var(--muted);
+      max-width: 520px;
+    }
+
+    main {
+      padding: 32px 20px 48px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px;
+      box-shadow: var(--shadow);
+      margin-bottom: 24px;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      color: var(--accent);
+      background: var(--container);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px 12px;
+      margin-bottom: 12px;
+    }
+
+    .badge-secondary {
+      background: var(--container-2);
+    }
+
+    .card h2 {
+      margin: 0 0 6px;
+      font-size: 24px;
+      letter-spacing: -0.01em;
+    }
+
+    .meta {
+      margin: 0 0 16px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .meta code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 13px;
+      background: var(--container);
+      padding: 2px 6px;
+      border-radius: 6px;
+      color: var(--text);
+    }
+
+    .features {
+      margin: 0 0 22px;
+      padding-left: 20px;
+      color: var(--text);
+    }
+
+    .features li {
+      margin-bottom: 8px;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 15px;
+      padding: 11px 20px;
+      border-radius: 12px;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #FFFFFF;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .btn-primary { color: #0D171B; }
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+    }
+
+    .btn-outline {
+      background: var(--surface);
+      color: var(--accent);
+      border: 1px solid var(--border);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--accent);
+    }
+
+    .section-title {
+      margin: 8px 0 14px;
+      font-size: 18px;
+      color: var(--text);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+    }
+
+    .mini-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+    }
+
+    .mini-card h3 {
+      margin: 0 0 6px;
+      font-size: 18px;
+    }
+
+    .mini-card p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px 20px 36px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    .footer-row {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <div class="brand">
+        <img src="hb-logo.png" alt="Логотип HoneyBadger">
+        <div>
+          <h1>HoneyBadger</h1>
+          <p>Офлайн-приложения для Android без облака, без водяных знаков и без подписок.</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <section class="card" aria-labelledby="scanner-title">
+        <span class="badge">Android · RuStore</span>
+        <h2 id="scanner-title">HB Сканер</h2>
+        <p class="meta">Офлайн-сканер — HoneyBadger · пакет <code>ru.aisuite.scanner</code></p>
+        <ul class="features">
+          <li><strong>100% офлайн:</strong> сканирование, обрезка, выравнивание горизонта и распознавание текста (OCR) работают прямо на телефоне.</li>
+          <li><strong>Таблицы в Excel и Word:</strong> редактируемая таблица с фото экспортируется в <code>.xlsx</code>, документы — в <code>.docx</code> и <code>.txt</code>.</li>
+          <li><strong>PDF без водяных знаков:</strong> экспорт документов с выбором качества, без дневных ограничений на PDF и TXT.</li>
+          <li><strong>Встроенный QR-сканер:</strong> чеки ФНС (54-ФЗ), платёжные реквизиты ГОСТ (ST00012), ссылки, Wi-Fi и штрихкоды с локальной историей.</li>
+          <li><strong>Приватность:</strong> документы не загружаются в облако, можно защитить вход PIN-кодом и биометрией.</li>
+        </ul>
+        <div class="actions">
+          <a class="btn btn-primary" href="scanner/privacy.html">Политика конфиденциальности</a>
+          <a class="btn btn-outline" href="mailto:honeybadger.apps@yandex.ru">Поддержка: honeybadger.apps@yandex.ru</a>
+        </div>
+      </section>
+
+      <h2 class="section-title">В планах линейки</h2>
+      <div class="grid">
+        <article class="mini-card">
+          <span class="badge badge-secondary">Волна 2 · В разработке</span>
+          <h3>HB Анализы</h3>
+          <p>Офлайн-расшифровка анализов крови и мочи, семейный архив и графики динамики без передачи медданных в облако.</p>
+        </article>
+        <article class="mini-card">
+          <span class="badge badge-secondary">Волна 3 · В планах</span>
+          <h3>HB Калории</h3>
+          <p>Счётчик калорий и КБЖУ офлайн: фото, штрихкод и голосовой ввод без навязчивых подписок.</p>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap footer-row">
+      <span>© 2026 HoneyBadger</span>
+      <span>По всем вопросам: <a href="mailto:honeybadger.apps@yandex.ru">honeybadger.apps@yandex.ru</a></span>
+    </div>
+  </footer>
+</body>
+</html>

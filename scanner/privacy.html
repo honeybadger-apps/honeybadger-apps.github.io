@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Политика конфиденциальности — HB Сканер (HoneyBadger)</title>
+  <meta name="description" content="Политика конфиденциальности Android-приложения HB Сканер (Офлайн-сканер — HoneyBadger), пакет ru.aisuite.scanner.">
+  <link rel="icon" type="image/png" href="../hb-logo.png">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg-start: #F3FAFA;
+      --bg-mid: #CCFBF1;
+      --bg-end: #D9EDFC;
+      --page: #F5FAFB;
+      --surface: #FFFFFF;
+      --container: #E2F7F4;
+      --accent: #246473;
+      --text: #172F38;
+      --muted: #4B616B;
+      --border: #D6E5E8;
+      --shadow: 0 8px 28px rgba(23, 47, 56, 0.08);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg-start: #0F1F24;
+        --bg-mid: #143239;
+        --bg-end: #122736;
+        --page: #0D171B;
+        --surface: #15242A;
+        --container: #1C3A40;
+        --accent: #5CC9C0;
+        --text: #EAF6F7;
+        --muted: #96B2BA;
+        --border: #223A42;
+        --shadow: 0 10px 32px rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--text);
+      background: var(--page);
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, var(--bg-start) 0%, var(--bg-mid) 52%, var(--bg-end) 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 28px 20px 32px;
+    }
+
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-bottom: 18px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .back-link:hover {
+      text-decoration: underline;
+    }
+
+    .title-row {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .title-row img {
+      width: 56px;
+      height: 56px;
+      border-radius: 14px;
+      background: var(--surface);
+      padding: 5px;
+      box-shadow: var(--shadow);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(24px, 4.5vw, 32px);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      margin: 8px 0 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .subtitle code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 13px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 1px 6px;
+      border-radius: 6px;
+      color: var(--text);
+    }
+
+    main {
+      padding: 28px 20px 48px;
+    }
+
+    article {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: clamp(22px, 4vw, 36px);
+      box-shadow: var(--shadow);
+    }
+
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 20px;
+      color: var(--text);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+
+    h2:first-child {
+      margin-top: 0;
+    }
+
+    p {
+      margin: 0 0 14px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.92em;
+      background: var(--container);
+      padding: 1px 5px;
+      border-radius: 5px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .updated {
+      margin-top: 24px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    footer {
+      padding: 0 20px 36px;
+      font-size: 14px;
+      color: var(--muted);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <a class="back-link" href="../index.html">← Все приложения HoneyBadger</a>
+      <div class="title-row">
+        <img src="../hb-logo.png" alt="Логотип HB Сканера">
+        <div>
+          <h1>Политика конфиденциальности HB Сканера</h1>
+          <p class="subtitle">Приложение «HB Сканер (Офлайн-сканер — HoneyBadger)», Android-пакет <code>ru.aisuite.scanner</code></p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <article>
+        <h2>Сканы, распознавание и хранение</h2>
+        <p>Обработка сканов на 100% локальная. Съёмка и импорт, обрезка, фильтры, распознавание текста и таблиц (OCR), поиск и экспорт работают на устройстве, в том числе в авиарежиме. Модели распознавания входят в приложение. Приложение не загружает фотографии, сканы, названия документов, результаты OCR, содержимое ячеек или поисковые запросы на серверы разработчика, в облачные OCR-сервисы или в рекламную сеть. Для сканирования не нужна учётная запись.</p>
+        <p>Страницы, миниатюры и результаты распознавания хранятся в приватном хранилище приложения. Для данных приложения отключено системное резервное копирование. Можно удалять документы в библиотеке и очищать временные файлы в настройках. Очистка данных приложения или его удаление стирает приватную библиотеку. Копии, которые вы уже сохранили в «Загрузки», выбрали для передачи через «Поделиться» или экспортировали в другое хранилище, удаляются там отдельно. При передаче файла выбранному приложению или поставщику хранилища применяются его условия и политика.</p>
+        <p>Камера используется после системного разрешения для съёмки документов и сканирования QR-кодов. При импорте через системный выбор фотографий приложение получает доступ к выбранным изображениям. Сканирование QR-кодов и штрихкодов также выполняется полностью локально. История отсканированных кодов хранится только в приватной базе данных на устройстве, не передаётся разработчику или в рекламную сеть, и её можно удалять по отдельности или очистить полностью прямо внутри QR-сканера. PIN и биометрия доступны по желанию. Биометрическую проверку выполняет Android, а приложение получает её результат. Локальная настройка PIN защищает вход в интерфейс приложения.</p>
+
+        <h2>Интернет и реклама Яндекса</h2>
+        <p>При доступном интернете версии с настроенной рекламой используют Yandex Mobile Ads SDK 8.8.0 (РСЯ). SDK загружает баннер для библиотеки документов и ролик по нажатию кнопки после исчерпания дневного лимита XLSX/DOCX. В рекламный запрос приложение добавляет идентификатор рекламного блока. Сканы и результаты распознавания в запрос не входят. Остаток дневного лимита хранится на устройстве. Подробнее: <a href="https://ads.yandex.com/helpcenter/ru/dev/android/app-privacy-android" rel="noopener">документация Yandex Mobile Ads SDK</a>.</p>
+        <p>Рекламный SDK включает AppMetrica как транзитивную зависимость (<code>io.appmetrica.analytics</code>). Приложение не настраивает отдельный счётчик AppMetrica и не отправляет в него события сканирования и OCR. Перед инициализацией рекламного SDK приложение отключает сбор геолокации (<code>setLocationTracking(false)</code>) и рекламную аналитику приложения (<code>setAppAdAnalyticsReporting(false)</code>), а для подбора и измерения рекламы разрешает стандартную работу рекламного SDK (<code>setUserConsent(true)</code>). В зависимости от конфигурации SDK могут обрабатываться технические данные, необходимые для доставки и измерения рекламы, например IP-адрес подключения, сведения о версии приложения и Android, модели устройства, рекламный идентификатор устройства и события показов или кликов. См. <a href="https://ads.yandex.com/helpcenter/ru/dev/android/app-privacy-android" rel="noopener">Yandex Mobile Ads SDK</a>, <a href="https://appmetrica.yandex.ru/docs/ru/data-security/google-data-safety" rel="noopener">AppMetrica</a> и <a href="https://yandex.ru/legal/confidential/" rel="noopener">политику Яндекса</a>.</p>
+        <p>Рекламный SDK может использовать рекламный идентификатор устройства (Google Advertising ID / <code>AD_ID</code>, который пользователь может сбросить или ограничить в настройках Android). При этом приложение по-прежнему исключает разрешения на точную, приблизительную и фоновую геолокацию, а также <code>ACCESS_ADSERVICES_TOPICS</code>. Координаты с телефона не запрашиваются и не передаются. IP-адрес сетевого соединения может использоваться сервисом для определения страны. Подробнее: <a href="https://appmetrica.yandex.ru/docs/ru/data-collection/geo" rel="noopener">AppMetrica о местоположении по IP</a>.</p>
+
+        <h2>Обращения</h2>
+        <p>По вопросам обработки данных и работы приложения можно обратиться к разработчику по электронной почте <a href="mailto:honeybadger.apps@yandex.ru">honeybadger.apps@yandex.ru</a> или по контактам, указанным в карточке «Офлайн-сканер — HoneyBadger» в RuStore.</p>
+
+        <p class="updated">Редакция от 24.12.2026</p>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    © 2026 HoneyBadger · <a href="../index.html">Главная</a> · <a href="mailto:honeybadger.apps@yandex.ru">honeybadger.apps@yandex.ru</a>
+  </footer>
+</body>
+</html>
